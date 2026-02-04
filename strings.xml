@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Analisador de Corridas</string>
+    <string name="service_description">Serviço de análise de corridas para Uber e 99</string>
+</resources>

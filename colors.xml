@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#FF5722</color>
+    <color name="colorPrimaryDark">#E64A19</color>
+    <color name="colorAccent">#FF9800</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorText">#212121</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorGreen">#00CC00</color>
+    <color name="colorYellow">#FFCC00</color>
+    <color name="colorRed">#FF0000</color>
+    <color name="colorOverlayBackground">#333333</color>
+    <color name="colorOverlayText">#FFFFFF</color>
+</resources>
